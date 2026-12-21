@@ -1,0 +1,1 @@
+{ "mcpServers": { "chipp-actions": { "url": "https://mcp.chipp.ai/mcp/actions" }, "unknown-one": { "url": "https://example.invalid/mcp" } } }

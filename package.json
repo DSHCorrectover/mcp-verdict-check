@@ -1,0 +1,11 @@
+{
+  "name": "mcp-verdict-check",
+  "version": "0.1.0",
+  "description": "Check your MCP servers against an independent 42,163-endpoint registry census. Offline-recomputable verdicts + receipts.",
+  "type": "module",
+  "bin": { "mcp-verdict-check": "index.mjs" },
+  "files": ["index.mjs", "data/verdict-index.json", "README.md", "LICENSE"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/DSHCorrectover/mcp-verdict-check.git" },
+  "author": "Guigui Wang <wangguigui@correctover.com>"
+}
